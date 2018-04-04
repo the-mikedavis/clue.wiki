@@ -164,7 +164,7 @@ create a new file that imports the required files like this:
 $ cp copySQL.txt copySQL.sql
 ```
 
-Edit the file with your editor of choice. Replace each instance of `<file`
+Edit the file with your editor of choice. Replace each instance of `<file>`
 with _the absolute path_ to the appropriate files. In the end, mine looks
 this:
 
