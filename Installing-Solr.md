@@ -6,8 +6,8 @@ $ sudo apt update
 $ sudo apt install default-jdk
 $ cd ~
 $ wget http://apache.claz.org/lucene/solr/7.3.0/solr-7.3.0.tgz
-$ tar zxf solr-7.2.1.tgz
-$ cd solr-7.2.1
+$ tar zxf solr-7.3.0.tgz
+$ cd solr-7.3.0
 ```
 
 On MacOS:
