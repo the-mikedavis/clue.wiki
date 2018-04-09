@@ -67,7 +67,7 @@ Spacial Reference System:
 Once you have the database set up, you can view this by doing...
 
 ```shell
-$ postgres --username=<username>
+$ postgres -U <username>
 <username>=# \c lasflores
 lasflores=# \dt --list tables
 lasflores=# \d construccion --list construccion table
