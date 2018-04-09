@@ -8,7 +8,7 @@ $ bin/solr create_core -c lasflores
 This will create a new Solr Core for named "lasflores." Cores have their own
 indices and configuration files. It's an atomic project. The core is stored
 in the Solr download folder `./server/solr/lasflores`. Inside there there's
-a `conf` directory and a `data directory. `data` holds the index, `conf` the
+a `conf` directory and a `data` directory. `data` holds the index, `conf` the
 configurations. The main file to edit is the `solrconfig.xml` in `conf`.
 First, though, go to `http://localhost:8983/solr/#/`. You'll notice under the
 cores section that _lasflores_ is now a core.
