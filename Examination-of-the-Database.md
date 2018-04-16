@@ -51,7 +51,7 @@ Workshop Table:
  wkt    | text                      |           |          |
 ```
 
-Spacial Reference System:
+Spatial Reference System:
 
 ```
                     Table "public.spatial_ref_sys"
